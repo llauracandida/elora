@@ -7,16 +7,16 @@ function App() {
       <header className="header">
         <a href="#home" className="brand">
           <span className="brand-name">ÉLORA</span>
-          <span className="brand-subtitle">DIGITAL CREATIVE STUDIO</span>
+          <span className="brand-subtitle">ESTÚDIO CRIATIVO DIGITAL</span>
         </a>
 
         <nav className="navigation">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#work">Selected Work</a>
+          <a href="#home">Início</a>
+          <a href="#about">Sobre</a>
+          <a href="#services">Serviços</a>
+          <a href="#work">Portfólio</a>
           <a href="#contact" className="nav-contact">
-            Let's talk <span>↗</span>
+            Vamos conversar <span>↗</span>
           </a>
         </nav>
       </header>
@@ -24,79 +24,79 @@ function App() {
       <main>
         <section className="hero-section" id="home">
           <div className="hero-topline">
-            <span>INDEPENDENT DIGITAL STUDIO</span>
-            <span>BASED IN BRAZIL · AVAILABLE WORLDWIDE</span>
+            <span>ESTÚDIO DIGITAL INDEPENDENTE</span>
+            <span>BRASIL · DISPONÍVEL PARA O MUNDO</span>
           </div>
 
           <div className="hero-content">
-            <p className="eyebrow">DESIGN · TECHNOLOGY · CREATIVITY</p>
+            <p className="eyebrow">DESIGN · TECNOLOGIA · CRIATIVIDADE</p>
 
             <h1>
-              We create digital
+              Criamos experiências
               <br />
-              experiences with
+              digitais com
               <br />
-              <span>intention.</span>
+              <span>propósito.</span>
             </h1>
 
             <div className="hero-bottom">
               <p>
-                Digital experiences crafted with purpose,
+                Experiências digitais desenvolvidas com intenção,
                 <br />
-                thoughtful design and technology.
+                design cuidadoso e tecnologia.
               </p>
 
               <a href="#work" className="circle-link">
-                <span>EXPLORE OUR WORK</span>
-                <span className="circle-arrow">↘</span>
+                <span>EXPLORE NOSSO PORTFÓLIO</span>
+                <span className="circle-arrow"></span>
               </a>
             </div>
           </div>
 
           <div className="hero-signature">
             <span>É</span>
-            <span>DESIGN WITH INTENTION.</span>
+            <span>DESIGN COM INTENÇÃO.</span>
             <span>2026</span>
           </div>
         </section>
 
         <section className="intro-section" id="about">
           <div className="section-label">
-            <span>01 / ABOUT ÉLORA</span>
-            <span>OUR PERSPECTIVE</span>
+            <span>01 / SOBRE A ÉLORA</span>
+            <span>NOSSA PERSPECTIVA</span>
           </div>
 
           <div className="intro-content">
-            <p className="eyebrow">MORE THAN A WEBSITE. A DIGITAL PRESENCE.</p>
+            <p className="eyebrow">MAIS QUE UM SITE. UMA PRESENÇA DIGITAL.</p>
 
             <h2>
-              We believe every brand deserves a
-              <span> digital presence as unique as its vision.</span>
+              Acreditamos que toda marca merece uma
+              <span> presença digital tão única quanto sua visão.</span>
             </h2>
 
             <p className="intro-description">
-              ÉLORA is an independent digital creative studio
-              focused on creating meaningful online experiences.
-              We bring together design, strategy and technology
-              to transform ideas into digital realities.
+              A ÉLORA é um estúdio criativo digital independente,
+              dedicado à criação de experiências online significativas.
+              Unimos design, estratégia e tecnologia para transformar
+              ideias em experiências digitais.
             </p>
           </div>
         </section>
 
         <section className="services-section" id="services">
           <div className="section-label">
-            <span>02 / WHAT WE DO</span>
-            <span>OUR SERVICES</span>
+            <span>02 / O QUE FAZEMOS</span>
+            <span>NOSSOS SERVIÇOS</span>
           </div>
 
           <div className="services-heading">
             <h2>
-              Thoughtful design.<br />
-              Purposeful technology.
+              Design com intenção.<br />
+              Tecnologia com propósito.
             </h2>
             <p>
-              Digital solutions designed to connect
-              brands with the people who matter.
+              Soluções digitais pensadas para conectar
+              marcas às pessoas que realmente importam.
             </p>
           </div>
 
@@ -104,47 +104,47 @@ function App() {
             <article className="service-item">
               <span>01</span>
               <h3>Web Design</h3>
-              <p>Visual identities translated into digital experiences.</p>
-              <span className="service-arrow">↗</span>
+              <p>Identidades visuais transformadas em experiências digitais.</p>
+              <span className="service-arrow"></span>
             </article>
 
             <article className="service-item">
               <span>02</span>
-              <h3>Web Development</h3>
-              <p>Functional, responsive and carefully developed websites.</p>
-              <span className="service-arrow">↗</span>
+              <h3>Desenvolvimento Web</h3>
+              <p>Sites funcionais, responsivos e desenvolvidos com cuidado.</p>
+              <span className="service-arrow"></span>
             </article>
 
             <article className="service-item">
               <span>03</span>
               <h3>E-commerce</h3>
-              <p>Digital storefronts built to create meaningful experiences.</p>
-              <span className="service-arrow">↗</span>
+              <p>Lojas virtuais criadas para proporcionar experiências únicas.</p>
+              <span className="service-arrow"></span>
             </article>
 
             <article className="service-item">
               <span>04</span>
-              <h3>Digital Solutions</h3>
-              <p>Custom applications and solutions for unique needs.</p>
-              <span className="service-arrow">↗</span>
+              <h3>Soluções Digitais</h3>
+              <p>Aplicações, sistemas e soluções personalizadas.</p>
+              <span className="service-arrow"></span>
             </article>
           </div>
         </section>
 
         <section className="work-section" id="work">
           <div className="section-label">
-            <span>03 / SELECTED WORK</span>
-            <span>A COLLECTION OF IDEAS</span>
+            <span>03 / PORTFÓLIO</span>
+            <span>UMA COLEÇÃO DE IDEIAS</span>
           </div>
 
           <div className="work-heading">
             <h2>
-              Ideas made<br />
-              digital.
+              Ideias que se<br />
+              tornam digitais.
             </h2>
             <p>
-              A selection of digital experiences
-              created with intention.
+              Uma seleção de experiências digitais
+              desenvolvidas com intenção.
             </p>
           </div>
 
@@ -157,15 +157,15 @@ function App() {
             >
               <div className="work-visual work-fashion">
                 <span>MAISON ÉLISE</span>
-                <p>THE ART OF DRESSING</p>
+                <p>A ARTE DE VESTIR</p>
               </div>
 
               <div className="work-caption">
                 <div>
                   <h3>Maison Élise</h3>
-                  <p>Fashion · E-commerce</p>
+                  <p>Moda · E-commerce</p>
                 </div>
-                <span>01 / LIVE PROJECT ↗</span>
+                <span>01 / PROJETO PUBLICADO </span>
               </div>
             </a>
 
@@ -177,64 +177,64 @@ function App() {
             >
               <div className="work-visual work-architecture">
                 <span>ATELIER 27</span>
-                <p>SPACE WITH PURPOSE</p>
+                <p>ESPAÇOS COM PROPÓSITO</p>
               </div>
 
               <div className="work-caption">
                 <div>
                   <h3>Atelier 27</h3>
-                  <p>Architecture · Institutional</p>
+                  <p>Arquitetura · Institucional</p>
                 </div>
-                <span>02 / LIVE PROJECT ↗</span>
+                <span>02 / PROJETO PUBLICADO </span>
               </div>
             </a>
           </div>
 
           <p className="portfolio-note">
-            Independent projects developed for the ÉLORA portfolio.
+            Projetos independentes desenvolvidos para o portfólio da ÉLORA.
           </p>
         </section>
 
         <section className="process-section">
           <div className="section-label">
-            <span>04 / OUR PROCESS</span>
-            <span>FROM IDEA TO REALITY</span>
+            <span>04 / NOSSO PROCESSO</span>
+            <span>DA IDEIA À REALIDADE</span>
           </div>
 
           <h2>
-            Every detail has<br />
-            a <span>purpose.</span>
+            Cada detalhe tem<br />
+            um <span>propósito.</span>
           </h2>
 
           <div className="process-list">
-            <div><span>01</span><p>Discovery</p></div>
-            <div><span>02</span><p>Strategy</p></div>
+            <div><span>01</span><p>Descoberta</p></div>
+            <div><span>02</span><p>Estratégia</p></div>
             <div><span>03</span><p>Design</p></div>
-            <div><span>04</span><p>Development</p></div>
-            <div><span>05</span><p>Launch</p></div>
+            <div><span>04</span><p>Desenvolvimento</p></div>
+            <div><span>05</span><p>Publicação</p></div>
           </div>
         </section>
 
         <section className="contact-section" id="contact">
-          <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
+          <p className="eyebrow">TEM UM PROJETO EM MENTE?</p>
           <h2>
-            Let's create something<br />
-            <span>meaningful.</span>
+            Vamos criar algo<br />
+            <span>significativo.</span>
           </h2>
-          <a href="mailto:hello@elora.studio" className="contact-link">
-            START A CONVERSATION ↗
+          <a href="mailto:lauracandidaprofissional@gmail.com" className="contact-link">
+            INICIE UMA CONVERSA 
           </a>
           <p className="contact-note">
-            Have an idea? We would love to hear about it.
+            Tem uma ideia? Será um prazer conhecer seu projeto.
           </p>
         </section>
       </main>
 
       <footer className="footer">
         <a href="#home" className="footer-brand">ÉLORA</a>
-        <p>Digital Creative Studio</p>
-        <span>DESIGN WITH INTENTION. © 2026</span>
-        <a href="#home">BACK TO TOP ↑</a>
+        <p>Estúdio Criativo Digital</p>
+        <span>DESIGN COM INTENÇÃO. © 2026</span>
+        <a href="#home">VOLTAR AO TOPO </a>
       </footer>
     </>
   )

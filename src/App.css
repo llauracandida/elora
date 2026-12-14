@@ -2,11 +2,12 @@
 /* HEADER */
 
 .header {
-  height: 105px;
-  padding: 0 8%;
+  min-height: 105px;
+  padding: 20px 8%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 30px;
   background: var(--ivory);
 }
 
@@ -15,6 +16,7 @@
   flex-direction: column;
   text-decoration: none;
   color: var(--burgundy);
+  flex-shrink: 0;
 }
 
 .brand-name {
@@ -26,22 +28,23 @@
 
 .brand-subtitle {
   font-size: 8px;
-  letter-spacing: 3px;
+  letter-spacing: 2.5px;
   margin-top: 9px;
 }
 
 .navigation {
   display: flex;
   align-items: center;
-  gap: 38px;
+  gap: clamp(15px, 3vw, 38px);
 }
 
 .navigation a {
   text-decoration: none;
   color: var(--stone);
   font-size: 11px;
-  letter-spacing: 1.2px;
+  letter-spacing: 0.8px;
   transition: color 0.3s;
+  white-space: nowrap;
 }
 
 .navigation a:hover {
@@ -70,6 +73,7 @@
 .hero-signature {
   display: flex;
   justify-content: space-between;
+  gap: 15px;
   font-size: 9px;
   letter-spacing: 2px;
 }
@@ -95,12 +99,13 @@
 
 .hero-content h1 {
   font-family: var(--serif);
-  font-size: clamp(65px, 8.5vw, 120px);
+  font-size: clamp(55px, 8.5vw, 120px);
   font-weight: 400;
   line-height: 0.98;
   letter-spacing: -3px;
   color: var(--ivory);
   margin-bottom: 45px;
+  overflow-wrap: break-word;
 }
 
 .hero-content h1 span {
@@ -112,6 +117,7 @@
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
+  gap: 25px;
 }
 
 .hero-bottom > p {
@@ -139,6 +145,7 @@
   place-items: center;
   font-size: 19px;
   transition: background 0.3s, color 0.3s;
+  flex-shrink: 0;
 }
 
 .circle-link:hover .circle-arrow {
@@ -162,6 +169,7 @@
 .section-label {
   display: flex;
   justify-content: space-between;
+  gap: 20px;
   border-bottom: 1px solid var(--sand);
   padding-bottom: 18px;
   color: var(--stone);
@@ -271,7 +279,7 @@
   font-size: 20px;
 }
 
-/* SELECTED WORK */
+/* PORTFOLIO */
 
 .work-section {
   background: var(--ivory);
@@ -283,8 +291,18 @@
 
 .work-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 35px;
+}
+
+.work-card {
+  min-width: 0;
+  text-decoration: none;
+  display: block;
+}
+
+.work-card-link {
+  cursor: pointer;
 }
 
 .work-visual {
@@ -295,6 +313,12 @@
   align-items: center;
   text-align: center;
   padding: 20px;
+  overflow: hidden;
+  transition: filter 0.3s, transform 0.3s;
+}
+
+.work-card:hover .work-visual {
+  filter: brightness(1.08);
 }
 
 .work-visual > span {
@@ -323,6 +347,7 @@
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
+  gap: 15px;
   margin-top: 20px;
 }
 
@@ -338,6 +363,10 @@
   font-size: 9px;
   color: var(--stone);
   margin-top: 7px;
+}
+
+.work-caption > span {
+  text-align: right;
 }
 
 .portfolio-note {
@@ -462,25 +491,62 @@
   color: var(--ivory);
 }
 
-/* RESPONSIVE */
+/* TABLETS */
 
-@media (max-width: 800px) {
+@media (max-width: 900px) {
   .header {
-    height: auto;
-    min-height: 95px;
-    padding: 22px 6%;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .navigation {
+    gap: 15px;
+  }
+
+  .navigation a {
+    font-size: 10px;
+  }
+
+  .intro-section,
+  .services-section,
+  .work-section,
+  .process-section {
+    padding: 90px 6%;
+  }
+
+  .service-item {
+    grid-template-columns: 35px 1fr 1fr 20px;
+    gap: 12px;
+  }
+
+  .work-visual {
+    min-height: 330px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .header {
+    min-height: auto;
+    padding: 24px 6%;
     flex-direction: column;
     gap: 22px;
   }
 
+  .brand {
+    align-items: center;
+  }
+
   .navigation {
-    gap: 18px;
-    flex-wrap: wrap;
+    width: 100%;
     justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px 20px;
   }
 
   .navigation a {
-    font-size: 9px;
+    font-size: 10px;
   }
 
   .hero-section {
@@ -488,46 +554,110 @@
     padding: 25px 6%;
   }
 
+  .hero-topline {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
   .hero-content {
     padding: 65px 0;
   }
 
-  .hero-content h1 {
-    letter-spacing: -1.5px;
+  .hero-content .eyebrow {
+    font-size: 8px;
+    letter-spacing: 2px;
   }
 
-  .hero-topline {
-    gap: 15px;
+  .hero-content h1 {
+    font-size: clamp(43px, 10vw, 65px);
+    letter-spacing: -1.5px;
+    line-height: 1.05;
+    margin-bottom: 35px;
+  }
+
+  .hero-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+  }
+
+  .hero-bottom > p {
+    font-size: 11px;
+  }
+
+  .circle-link {
+    font-size: 8px;
+  }
+
+  .hero-signature {
     font-size: 7px;
+    letter-spacing: 1px;
   }
 
   .intro-section,
   .services-section,
   .work-section,
   .process-section {
-    padding: 80px 6%;
+    padding: 75px 6%;
+  }
+
+  .section-label {
+    font-size: 7px;
+    letter-spacing: 1px;
+    gap: 10px;
+  }
+
+  .section-label span:last-child {
+    text-align: right;
   }
 
   .intro-content {
     margin-top: 65px;
   }
 
+  .intro-content .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .intro-content h2,
+  .services-heading h2 {
+    font-size: clamp(37px, 9vw, 52px);
+  }
+
+  .intro-description {
+    margin-top: 25px;
+    font-size: 12px;
+  }
+
   .services-heading,
   .work-heading {
     flex-direction: column;
     align-items: flex-start;
-    margin: 55px 0 45px;
+    margin: 50px 0 40px;
+    gap: 20px;
+  }
+
+  .services-heading > p,
+  .work-heading > p {
+    font-size: 11px;
   }
 
   .service-item {
-    grid-template-columns: 30px 1fr 20px;
-    gap: 12px;
-    padding: 20px 0;
+    grid-template-columns: 25px minmax(0, 1fr) 20px;
+    gap: 10px;
+    padding: 18px 0;
+    min-height: auto;
+  }
+
+  .service-item h3 {
+    font-size: 21px;
   }
 
   .service-item p {
     grid-column: 2;
     grid-row: 2;
+    font-size: 10px;
   }
 
   .service-arrow {
@@ -535,50 +665,106 @@
     grid-row: 1;
   }
 
+  .work-heading h2,
+  .process-section h2 {
+    font-size: clamp(50px, 12vw, 70px);
+  }
+
   .work-grid {
     grid-template-columns: 1fr;
-    gap: 40px;
+    gap: 38px;
   }
 
   .work-visual {
-    min-height: 320px;
+    min-height: 310px;
+  }
+
+  .work-caption h3 {
+    font-size: 21px;
+  }
+
+  .work-caption p,
+  .work-caption > span {
+    font-size: 8px;
+  }
+
+  .process-section h2 {
+    margin: 60px 0 45px;
+  }
+
+  .process-list > div {
+    gap: 25px;
+    min-height: 68px;
+  }
+
+  .process-list p {
+    font-size: 21px;
   }
 
   .contact-section {
-    padding: 90px 6%;
+    padding: 85px 6%;
+  }
+
+  .contact-section h2 {
+    font-size: clamp(43px, 10vw, 65px);
+  }
+
+  .contact-section .eyebrow {
+    font-size: 8px;
+    letter-spacing: 2px;
   }
 
   .footer {
     flex-direction: column;
     text-align: center;
     padding: 35px 6%;
+    gap: 18px;
   }
 }
 
-@media (max-width: 420px) {
+/* CELULARES PEQUENOS */
+
+@media (max-width: 380px) {
   .navigation {
-    gap: 12px;
+    gap: 13px;
   }
 
-  .hero-bottom {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 30px;
+  .navigation a {
+    font-size: 9px;
   }
 
-  .hero-topline span:last-child {
-    text-align: right;
+  .hero-topline {
+    font-size: 6px;
   }
 
-  .hero-signature {
-    font-size: 7px;
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .section-label {
+    font-size: 6px;
+  }
+
+  .work-visual {
+    min-height: 260px;
   }
 
   .work-caption {
-    gap: 12px;
+    flex-direction: column;
   }
 
   .work-caption > span {
-    text-align: right;
+    text-align: left;
+  }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
