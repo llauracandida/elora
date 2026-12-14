@@ -16,7 +16,7 @@ function App() {
           <a href="#services">Serviços</a>
           <a href="#work">Portfólio</a>
           <a href="#contact" className="nav-contact">
-            Vamos conversar <span>↗</span>
+            Vamos conversar <span></span>
           </a>
         </nav>
       </header>
