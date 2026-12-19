@@ -148,47 +148,90 @@ function App() {
             </p>
           </div>
 
-          <div className="work-grid">
-            <a
-              href="https://maison-elise-nine.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="work-card work-card-link"
-            >
-              <div className="work-visual work-fashion">
-                <span>MAISON ÉLISE</span>
-                <p>A ARTE DE VESTIR</p>
-              </div>
+         
 
-              <div className="work-caption">
-                <div>
-                  <h3>Maison Élise</h3>
-                  <p>Moda · E-commerce</p>
-                </div>
-                <span>01 / PROJETO PUBLICADO </span>
-              </div>
-            </a>
+<div className="work-grid">
+  <a
+    href="https://maison-elise-nine.vercel.app/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="work-card work-card-link"
+  >
+    <div className="work-visual work-fashion">
+      <span>MAISON ÉLISE</span>
+      <p>A ARTE DE VESTIR</p>
+    </div>
 
-            <a
-              href="https://atelier-27-alpha.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="work-card work-card-link"
-            >
-              <div className="work-visual work-architecture">
-                <span>ATELIER 27</span>
-                <p>ESPAÇOS COM PROPÓSITO</p>
-              </div>
+    <div className="work-caption">
+      <div>
+        <h3>Maison Élise</h3>
+        <p>Moda · E-commerce</p>
+      </div>
+      <span>01 / PROJETO PUBLICADO</span>
+    </div>
+  </a>
 
-              <div className="work-caption">
-                <div>
-                  <h3>Atelier 27</h3>
-                  <p>Arquitetura · Institucional</p>
-                </div>
-                <span>02 / PROJETO PUBLICADO </span>
-              </div>
-            </a>
-          </div>
+  <a
+    href="https://atelier-27-alpha.vercel.app"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="work-card work-card-link"
+  >
+    <div className="work-visual work-architecture">
+      <span>ATELIER 27</span>
+      <p>ESPAÇOS COM PROPÓSITO</p>
+    </div>
+
+    <div className="work-caption">
+      <div>
+        <h3>Atelier 27</h3>
+        <p>Arquitetura · Institucional</p>
+      </div>
+      <span>02 / PROJETO PUBLICADO</span>
+    </div>
+  </a>
+
+  <a
+    href="https://myclset.netlify.app"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="work-card work-card-link"
+  >
+    <div className="work-visual work-mycloset">
+      <span>MYCLOSET</span>
+      <p>SEU GUARDA-ROUPA DIGITAL</p>
+    </div>
+
+    <div className="work-caption">
+      <div>
+        <h3>MyCloset</h3>
+        <p>Tecnologia · Aplicação Web</p>
+      </div>
+      <span>03 / PROJETO PUBLICADO</span>
+    </div>
+  </a>
+
+  <a
+    href="https://maira-resort.vercel.app"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="work-card work-card-link"
+  >
+    <div className="work-visual work-maira">
+      <span>MAÍRA</span>
+      <p>SEU TEMPO. SEU LUGAR.</p>
+    </div>
+
+    <div className="work-caption">
+      <div>
+        <h3>MAÍRA Resort</h3>
+        <p>Hospitalidade · Luxury Resort</p>
+      </div>
+      <span>04 / PROJETO PUBLICADO</span>
+    </div>
+  </a>
+</div>
+
 
           <p className="portfolio-note">
             Projetos independentes desenvolvidos para o portfólio da ÉLORA.
