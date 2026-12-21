@@ -55,3 +55,25 @@ button {
   width: 100%;
   min-height: 100vh;
 }
+
+/* ÉLAN — SELECTED WORK */
+
+.work-elan {
+  background:
+    linear-gradient(rgba(57, 42, 37, 0.12), rgba(57, 42, 37, 0.25)),
+    linear-gradient(135deg, #e9dfd2, #a58c79 55%, #705447);
+  color: #faf7f1;
+}
+
+.work-elan span {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 6vw, 76px);
+  letter-spacing: 8px;
+  font-weight: 400;
+}
+
+.work-elan p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-top: 14px;
+}
